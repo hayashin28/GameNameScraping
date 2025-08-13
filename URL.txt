@@ -1,0 +1,3 @@
+https://www.nopaystation.com/search?query=&platform=psv&category=game&region=jp&limit=10&orderBy=completionDate&sort=DESC&missing=Show
+
+https://renascene.com/psv/info/card/158
